@@ -1,0 +1,9 @@
+pub const Asteroid = @import("components/asteroid.zig").Asteroid;
+pub const Body = @import("components/body.zig").Body;
+pub const Controllable = @import("components/controllable.zig").Controllable;
+pub const DestroyAt = @import("components/destroy-at.zig").DestroyAt;
+pub const Invisible = @import("components/invisible.zig").Invisible;
+pub const Laser = @import("components/laser.zig").Laser;
+pub const Player = @import("components/player.zig").Player;
+pub const Polygons = @import("components/polygons.zig").Polygons;
+pub const Renderable = @import("components/renderable.zig").Renderable;
